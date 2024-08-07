@@ -68,4 +68,4 @@ bool ?DrawingEnabled (The ? object's visibility only.)
 
 ? = group you want here.
 
-When creating a project
+When [Creating a Project](https://github.com/Outsidetheboxgames/3DS-Game-Maker/wiki/Creating-a-Project-in-the-Editor.) you should have default groups such as `Game` in the `Global Groups` parameter and a corresponding bool in the `Global Group Defaults` set to `true` or `false`.
