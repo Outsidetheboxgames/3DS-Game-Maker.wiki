@@ -62,6 +62,7 @@ Example -> `SELFOBJEnabled = GROUPENABLE;`
 ? = object you want here.
 
 bool ?Enabled (The ? object's visibility and functionality.)
+
 bool ?DrawingEnabled (The ? object's visibility only.)
 
 ## Visibility and Functionality Groups:
