@@ -1,5 +1,7 @@
 # Creating your first project!
 
+Step -1. First of all you should have the Godot project open in 4.2 or above.
+
 ## How to:
 
 1. First make a new scene with the node type `Node`.
