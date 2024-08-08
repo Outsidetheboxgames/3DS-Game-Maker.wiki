@@ -7,3 +7,5 @@
 3. Finally, add the project to Godot 4 using the Import button in the Project Manager.
 
 4. Also, check out the examples to get an idea and feel for the scripts and workflow.
+
+Next we have to [Create a 3DS Project](https://github.com/Outsidetheboxgames/3DS-Game-Maker/wiki/Creating-a-Project-in-the-Editor.).
